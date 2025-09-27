@@ -1,0 +1,34 @@
+{
+  "name": "dhaman-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio website with AI chatbot",
+  "main": "index.html",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "echo 'Static site - no build process needed'",
+    "serve": "node server.js",
+    "static": "npx http-server . -p 8080"
+  },
+  "keywords": [
+    "portfolio",
+    "data-analyst",
+    "personal-website",
+    "chatbot",
+    "ai"
+  ],
+  "author": "Dhaman Manikanth",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
